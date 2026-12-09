@@ -3,6 +3,10 @@ title: Talks
 ---
 
 ## Talks
+* [Geometry & Topology Seminar](https://d31hzlhk6di2h5.cloudfront.net/20261111/ba/ea/e4/b9/986b69b74ab3047f4251220d/Parlak_G___T_Seminar_November.pdf), Sydney Mathematical Research Institute, November 2026.
+
+* [GGT Seminar](https://lawk-mineh.github.io/seminar/), Universität Bonn, October 2026.
+
 * [Nonlinear Algebra Seminar](https://www.mis.mpg.de/de/events/event/pseudo-anosov-flows-via-veering-triangulations-1), Max Planck Institute for Mathematics in the Sciences, June 2026.
 
 * [Recent Progress in Topological and Geometric Structures in Low Dimensions](https://www.slmath.org/workshops/1141), Simons Laufer Mathematical Sciences Institute, March 2026. <!--[(RECORDING)](https://player.vimeo.com/video/1176390733)-->
